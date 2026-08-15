@@ -1,0 +1,4 @@
+import { describe, expect, it } from 'vitest';
+import { auditMessages } from './audit';
+const matched = { adHeadline:'Automate your sales workflow',adBody:'For B2B operations teams',adCta:'Book a workflow review',pageHeadline:'Automate your B2B sales workflow',pageBody:'A workflow review for operations teams',pageCta:'Book a workflow review',audience:'operations teams',offer:'workflow review' };
+describe('auditMessages',()=>{it('rewards aligned campaign messaging',()=>{const result=auditMessages(matched);expect(result.score).toBeGreaterThan(70);expect(result.ctaMatch).toBe(true)});it('flags missing page language',()=>{const result=auditMessages({...matched,pageHeadline:'Welcome',pageBody:'General services',pageCta:'Contact'});expect(result.missingOnPage.length).toBeGreaterThan(0);expect(result.score).toBeLessThan(50)})});
