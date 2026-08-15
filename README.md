@@ -2,6 +2,11 @@
 
 Compare an ad with its landing page and expose promise, audience, offer, CTA, and language mismatches before they waste campaign traffic.
 
+[![Verify](https://github.com/Jamilof1/landing-page-message-auditor/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Jamilof1/landing-page-message-auditor/actions/workflows/ci.yml)
+[View in Jamil Darwish's portfolio](https://jamildarwish.com/#marketing-systems-lab) · [MIT License](./LICENSE)
+
+![Landing Page Message Auditor interface](./public/preview.png)
+
 ## What it proves
 
 - Transparent message-match scoring and gap detection
